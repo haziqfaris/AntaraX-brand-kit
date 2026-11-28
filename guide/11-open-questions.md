@@ -48,3 +48,8 @@ These are open design/rollout questions; the six-family taxonomy itself is appro
 33. **Shen.** Kept for a future command centre over everything (10, 11 November 2026). How it is written and said, what it means, and its layer, when it is designed.
 34. **"Harmoniks" against Harmonik.** Two REKA frameworks are called Harmoniks; Harmonik is PLExyz's owner. *Recommendation:* confirm there is no confusion or legal conflict before either name appears anywhere public.
 
+
+## From the comparison with industry standards (29 November 2026)
+
+35. **Design tokens format.** `tokens/tokens.json` writes each token as `value` and `use`. The format that design tools and token builders read (the W3C Design Tokens Community Group's) writes `$value` and `$type`. *Recommendation:* keep this file as the source and generate a second file in that format, so a design tool can read the kit without a hand-made conversion. Needs an owner decision; the same question is open in the REKA kit (17).
+36. **Two gaps in the Dashboard kit's accessibility and sign-in rules.** (a) The kit asks for WCAG 2.2 AA (13 §10, AXLE SPEC §16), and the floating top bar stays in view as a page scrolls. WCAG 2.2's criterion 2.4.11, Focus Not Obscured, means a control that has keyboard focus must not be hidden behind it. Nothing in the kit says how. *Recommendation:* one line in the shell's spec and its check: scroll padding at the top at least as tall as the bar. (b) `getting-in/SPEC.md` §6 says passkeys "come later, as an addition". *Recommendation:* name the trigger now, such as "when the auth provider the products use supports them in production", so the line is a plan and not a hope. Either change bumps the Dashboard kit's version and is an owner decision.
